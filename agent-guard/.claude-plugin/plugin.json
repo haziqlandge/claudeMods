@@ -1,0 +1,6 @@
+{
+  "name": "agent-guard",
+  "version": "0.1.0",
+  "description": "Asks you before Claude starts, resumes or re-tasks any agent",
+  "author": { "name": "Haziq" }
+}
